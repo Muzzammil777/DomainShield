@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="t d">
+<title id="t">DomainShield — Your web. Your rules.</title>
+<desc id="d">A teal shield beside the name of the free local Android DNS blocker.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1725"/><stop offset="1" stop-color="#152a3b"/></linearGradient>
+ <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#21384b" stroke-width="1"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#4bf0d4" stop-opacity=".18"/><stop offset="1" stop-color="#4bf0d4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="918" height="248" rx="25" fill="url(#bg)" stroke="#29465a" stroke-width="2"/>
+<rect x="3" y="3" width="914" height="244" rx="23" fill="url(#g)" opacity=".7"/>
+<circle cx="757" cy="125" r="117" fill="url(#glow)"/>
+<g fill="none" stroke="#315669" stroke-width="1.5" opacity=".9"><circle cx="756" cy="125" r="91"/><circle cx="756" cy="125" r="75" stroke-dasharray="3 8"/><path d="M610 125H665M846 125H895M756 34V13M756 216V237"/></g>
+<path d="M756 54 813 78v39c0 40-26 66-57 83-31-17-57-43-57-83V78Z" fill="#133a42" stroke="#36e2ce" stroke-width="3"/>
+<path d="m730 132 17 17 35-42" fill="none" stroke="#36e2ce" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="846" cy="125" r="4" fill="#36e2ce"/><circle cx="665" cy="125" r="4" fill="#36e2ce"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="48" y="54" fill="#36e2ce" font-size="13" font-weight="700" letter-spacing="3">OPEN SOURCE / ANDROID</text>
+<text x="45" y="112" fill="#edf6f8" font-size="49" font-weight="700">DomainShield</text>
+<text x="48" y="150" fill="#d1e4ee" font-size="23">Your web. Your rules.</text>
+<text x="48" y="181" fill="#9fb5c2" font-size="16">Custom domain filtering · private by design</text>
+<g font-size="12" font-weight="700"><rect x="48" y="203" width="88" height="26" rx="13" fill="#173c41"/><text x="63" y="221" fill="#36e2ce">NO ROOT</text><rect x="147" y="203" width="110" height="26" rx="13" fill="#173c41"/><text x="161" y="221" fill="#36e2ce">NO ACCOUNT</text><rect x="268" y="203" width="87" height="26" rx="13" fill="#173c41"/><text x="282" y="221" fill="#36e2ce">MIT LICENSE</text></g>
+</g></svg>
